@@ -1,8 +1,8 @@
 # Boost-x-daily 20261210 — four quote posts from @cancan2799
 
-[![make.fun](https://make.fun/badge/boost-x-daily-20261210-2000)](https://make.fun/bounty/boost-x-daily-20261210-2000)
-[![make.fun](https://make.fun/badge/boost-x-daily-20261210-2000/entries)](https://make.fun/bounty/boost-x-daily-20261210-2000)
-[![make.fun](https://make.fun/badge/boost-x-daily-20261210-2000/prize)](https://make.fun/bounty/boost-x-daily-20261210-2000)
+[![make.fun · boost-x-daily-20261210-2000](https://make.fun/badge/boost-x-daily-20261210-2000.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261210-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261210-2000/kemiri925-source/boost-x-daily-20261210/rank.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261210-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261210-2000/kemiri925-source/boost-x-daily-20261210/reward.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261210-2000)
 
 Entry for the [boost-x-daily-20261210-2000](https://make.fun/bounty/boost-x-daily-20261210-2000) bounty on [make.fun](https://make.fun): four quote posts from [@cancan2799](https://x.com/cancan2799) answering the newest posts of [@makefunai](https://x.com/makefunai). The round is $100, free to enter, and closes Sat 12 Dec 2026 03:00 WIB (2026-12-11T20:00:00Z). Play code: `makefun-alpaca-limerick-elm` (code 0 of 4). Pool floor: [2130517402744131860](https://x.com/makefunai/status/2130517402744131860) (Cloud Media Shrinker).
 
